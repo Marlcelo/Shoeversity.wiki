@@ -9,7 +9,7 @@ Note that this time, we will use `GitHub Projects` to assign tasks and monitor o
 * [Coding Convention](https://github.com/Marlcelo/Shoeversity/wiki/Coding-Convention)
 * [Writing Commit Messages](https://github.com/Marlcelo/Shoeversity/wiki/Writing-Good-Commit-Messages)
 * [Database Naming Convention](https://github.com/Marlcelo/Shoeversity/wiki/Database-Naming-Convention)
-* [GitHub Issues Vs. Projects](https://github.com/Marlcelo/Shoeversity/projects/1#card-7993908)
+* [GitHub Issues Vs. Projects](https://github.com/Marlcelo/Shoeversity/wiki/GitHub-Issues-Vs.-Projects)
 
 ## Software Tools and Libraries
 * [XAMPP](https://www.apachefriends.org/index.html)
