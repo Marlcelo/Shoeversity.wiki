@@ -1,4 +1,4 @@
-Project Structure (as of 03/08/18) is as outlined below:
+Project Structure (as of 03/08/18) is outlined below:
 
 **Shoeversity**
 > `bootstrap-3.3.7`
