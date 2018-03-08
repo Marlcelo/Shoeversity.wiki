@@ -1,7 +1,7 @@
 Project Structure (as of 03/08/18) is as outlined below:
 
-_Shoeversity_
-> bootstrap-3.3.7
+**Shoeversity**
+> `bootstrap-3.3.7`
 >
 > > css
 >
@@ -10,17 +10,17 @@ _Shoeversity_
 > > js
 >
 >
-> css
+> `css`
 >
-> database
+> `database`
 >
-> images
+> `images`
 >
 > > icons
 >
 > > logos
 >
-> > > `shoeversity-logo.jpg`
+> > > _shoeversity-logo.jpg_
 >
 > > misc
 >
@@ -40,9 +40,9 @@ _Shoeversity_
 >
 > > > > womens
 >
-> js
+> `js`
 >
-> templates
+> `templates`
 >
 > > admin
 >
@@ -50,7 +50,7 @@ _Shoeversity_
 >
 > > users
 >
-> views
+> `views`
 > 
 > > admin
 >
@@ -60,6 +60,6 @@ _Shoeversity_
 >
 > > users
 >
-> README.md
+> `README.md`
 >
-> shoeversity.sql
+> `shoeversity.sql`
