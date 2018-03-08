@@ -1,0 +1,2 @@
+# Welcome to the Shoeversity wiki!
+This wiki was made for anyone else who will be using, developing, and maintaining Shoeversity. Any collaborator of this repository is welcomed to make edits to this wiki.
