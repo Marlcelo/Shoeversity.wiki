@@ -17,10 +17,10 @@ Note that this time, we will use `GitHub Projects` to assign tasks and monitor o
 * Apache Web Server
 * MySQL Database Server
 * PHP 5.0 and above
-* [Bootstrap v3](http://getbootstrap.com/)
-* [Layoutit!](http://www.layoutit.com/)
-* [Material Icons](https://material.io/icons/) or [Material Design Icons](https://materialdesignicons.com/) (_better_)
 * [Sublime Text 3](https://www.sublimetext.com/3)
 * [Sublime Text 3 Plugins!!!](https://www.sitepoint.com/10-essential-sublime-text-plugins-full-stack-developer/) - Consider installing `ColorPicker` and `DocBlockr`
   * `ColorPicker` - a built-in color picker plugin for Sublime Text 3
   * `DocBlockr` - AUTO CODE COMMENTS GENERATOR! Super useful
+* [Bootstrap v3](http://getbootstrap.com/)
+* [Layoutit!](http://www.layoutit.com/)
+* [Material Icons](https://material.io/icons/) or [Material Design Icons](https://materialdesignicons.com/) (_better_)
