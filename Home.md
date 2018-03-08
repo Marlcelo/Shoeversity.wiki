@@ -22,3 +22,5 @@ Note that this time, we will use `GitHub Projects` to assign tasks and monitor o
 * [Layoutit!](http://www.layoutit.com/)
 * [Material Icons](https://material.io/icons/) or [Material Design Icons](https://materialdesignicons.com/) (_better_)
 * [Sublime Plugins!!!](https://www.sitepoint.com/10-essential-sublime-text-plugins-full-stack-developer/) - Consider downloading `ColorPicker` and `DocBlockr`
+  * `ColorPicker` - a built-in color picker plugin for Sublime Text 3
+  * `DocBlockr` - AUTO CODE COMMENTS GENERATOR! Super useful
