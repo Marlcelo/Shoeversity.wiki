@@ -4,7 +4,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 ## Documentation
 * [Coding Convention]
 * [Writing Commit Messages]
-* [Database Naming Convention]
+* [Database Naming Convention](https://github.com/Marlcelo/Shoeversity/wiki/Database-Naming-Convention)
 
 
 ## Software Tools and Libraries
