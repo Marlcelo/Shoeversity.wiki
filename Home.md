@@ -21,3 +21,4 @@ Note that this time, we will use `GitHub Projects` to assign tasks and monitor o
 * [Bootstrap v3](http://getbootstrap.com/)
 * [Layoutit!](http://www.layoutit.com/)
 * [Material Icons](https://material.io/icons/) or [Material Design Icons](https://materialdesignicons.com/) (_better_)
+* [Sublime Plugins!!!](https://www.sitepoint.com/10-essential-sublime-text-plugins-full-stack-developer/) - Consider downloading `ColorPicker` and `DocBlockr`
