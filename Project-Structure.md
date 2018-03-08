@@ -1,65 +1,65 @@
 Project Structure (as of 03/08/18) is outlined below:
 
 **Shoeversity**
-> `bootstrap-3.3.7`
+> **`bootstrap-3.3.7`**
 >
-> > css
+> > `css`
 >
-> > fonts
+> > `fonts`
 >
-> > js
+> > `js`
 >
 >
-> `css`
+> **`css`**
 >
-> `database`
+> **`database`**
 >
-> `images`
+> **`images`**
 >
-> > icons
+> > `icons`
 >
-> > logos
+> > `logos`
 >
 > > > _shoeversity-logo.jpg_
 >
-> > misc
+> > `misc`
 >
-> > php-uploads
+> > `php-uploads`
 >
-> > > profile-pics
+> > > `profile-pics`
 >
-> > > > admin
+> > > > `admin`
 >
-> > > > brands
+> > > > `brands`
 >
-> > > > users
+> > > > `users`
 >
-> > > shoes
+> > > `shoes`
 >
-> > > > mens
+> > > > `mens`
 >
-> > > > womens
+> > > > `womens`
 >
-> `js`
+> **`js`**
 >
-> `templates`
+> **`templates`**
 >
-> > admin
+> > `admin`
 >
-> > brands
+> > `brands`
 >
-> > users
+> > `users`
 >
-> `views`
+> **`views`**
 > 
-> > admin
+> > `admin`
 >
-> > brands
+> > `brands`
 >
-> > modals
+> > `modals`
 >
-> > users
+> > `users`
 >
-> `README.md`
+> _README.md_
 >
-> `shoeversity.sql`
+> _shoeversity.sql_
