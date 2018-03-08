@@ -1,10 +1,13 @@
 # Welcome to the Shoeversity wiki!
-This wiki was made for anyone else who will be using, developing, and maintaining Shoeversity. Any collaborator of this repository is welcomed to make edits to this wiki.
+This wiki was made for anyone else who will be using, developing, and maintaining Shoeversity. Any collaborator of this repository is welcomed to make edits to this wiki. Please read through the documentation, especially the database naming convention. 
+
+
 
 ## Documentation
 * [Coding Convention](https://github.com/Marlcelo/Shoeversity/wiki/Coding-Convention)
 * [Writing Commit Messages](https://github.com/Marlcelo/Shoeversity/wiki/Writing-Good-Commit-Messages)
 * [Database Naming Convention](https://github.com/Marlcelo/Shoeversity/wiki/Database-Naming-Convention)
+
 
 
 ## Software Tools and Libraries
