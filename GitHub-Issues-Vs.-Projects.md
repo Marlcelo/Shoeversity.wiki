@@ -1,5 +1,5 @@
 ## GitHub Issues
-**_@Che, pa add nalang ng naming conventions + issue labels thanks_**
+
 
 > 
 
